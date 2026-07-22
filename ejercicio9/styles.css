@@ -1,0 +1,15 @@
+.padre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffebee;
+}
+
+.hijo {
+    background-color: #e53935;
+    color: white;
+    font-size: 2rem;
+    padding: 40px;
+    border-radius: 12px;
+}

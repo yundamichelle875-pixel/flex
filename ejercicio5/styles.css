@@ -1,0 +1,17 @@
+.contenedor{
+    display: flex;
+    background-color: #ffe0b2;
+    padding: 10px;
+}
+
+.caja{
+    background-color: #1976d2;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.a{ flex: 1; }
+.b{ flex: 2; }
+.c{ flex: 1; }

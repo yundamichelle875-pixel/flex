@@ -1,0 +1,19 @@
+.contenedor{
+    display: flex;
+    align-items: center;
+    background-color: #ffe0b2;
+    height: 200px;
+}
+
+.caja{
+    background-color: #ff9800;
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.especial {
+    align-self: flex-end;
+    background-color: #e65100;
+}

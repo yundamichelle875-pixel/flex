@@ -1,0 +1,6 @@
+.contenedor{
+    display: flex;
+    align-items: stretch;
+    background-color: #c8e6c9;
+    height: 200px;
+}
